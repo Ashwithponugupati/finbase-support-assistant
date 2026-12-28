@@ -13,6 +13,7 @@ FRONTEND_DIST = BACKEND.parent / "frontend" / "dist"
 
 EMBED_MODEL = os.getenv("EMBED_MODEL", "BAAI/bge-small-en-v1.5")
 EMBED_CACHE = os.getenv("EMBED_CACHE") or None
+EMBED_THREADS = int(os.getenv("EMBED_THREADS", "0")) or None   # None: one per core
 
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "1200"))     # characters; keeps the policy tables whole
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))

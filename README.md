@@ -118,6 +118,7 @@ python -m evaluation.answers      # full answers with the configured LLM
 | `TOP_K` | `4` | Chunks sent to the LLM |
 | `MIN_SIMILARITY` | `0.55` | Below this, no answer is attempted |
 | `CHUNK_SIZE`, `CHUNK_OVERLAP` | `1200`, `100` | Characters |
+| `EMBED_THREADS` | one per core | The Docker image uses `1` to stay within 512 MB of memory |
 | `CORS_ORIGINS` | `http://localhost:5173` | Only needed if the frontend is hosted separately |
 
 ### Deploy

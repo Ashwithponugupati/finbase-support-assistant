@@ -66,7 +66,8 @@ class Embedder:
     PREFIX = "Represent this sentence for searching relevant passages: "
 
     def __init__(self, model: str = config.EMBED_MODEL):
-        self.model = TextEmbedding(model, cache_dir=config.EMBED_CACHE)
+        self.model = TextEmbedding(model, cache_dir=config.EMBED_CACHE, threads=config.EMBED_THREADS,
+                                   enable_cpu_mem_arena=False)   # frees memory after use; small servers need it
         self.prefix = self.PREFIX if "bge" in model else ""
 
     def documents(self, texts: list[str]) -> np.ndarray:
