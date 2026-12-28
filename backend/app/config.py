@@ -25,6 +25,8 @@ MIN_SIMILARITY = float(os.getenv("MIN_SIMILARITY", "0.55"))  # tuned in evaluati
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "http://127.0.0.1:11434/v1").rstrip("/")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "ollama")
 LLM_MODEL = os.getenv("LLM_MODEL", "llama3.2")
+LLM_MAX_TOKENS = int(os.getenv("LLM_MAX_TOKENS", "300"))
+LLM_REASONING_EFFORT = os.getenv("LLM_REASONING_EFFORT", "")   # e.g. "low" for openai/gpt-oss-120b
 LLM_TIMEOUT = float(os.getenv("LLM_TIMEOUT", "120"))
 
 CORS_ORIGINS = os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",")

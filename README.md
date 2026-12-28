@@ -114,6 +114,8 @@ python -m evaluation.answers      # full answers with the configured LLM
 | `LLM_BASE_URL` | `http://127.0.0.1:11434/v1` | OpenAI-compatible API address |
 | `LLM_API_KEY` | `ollama` | Key for a hosted model |
 | `LLM_MODEL` | `llama3.2` | Model name |
+| `LLM_MAX_TOKENS` | `300` | Use about `1000` for reasoning models, which also spend tokens on thinking |
+| `LLM_REASONING_EFFORT` | empty | `low` for reasoning models such as `openai/gpt-oss-120b` |
 | `PIECE_SIZE` | `350` | Characters in each searched piece |
 | `TOP_K` | `4` | Chunks sent to the LLM |
 | `MIN_SIMILARITY` | `0.55` | Below this, no answer is attempted |
@@ -124,7 +126,8 @@ python -m evaluation.answers      # full answers with the configured LLM
 ### Deploy
 The `Dockerfile` builds the frontend, downloads the embedding model and builds the index, so no persistent disk is needed.
 On any Docker host (for example Render), create a web service from this repository and set `LLM_BASE_URL`, `LLM_API_KEY` and
-`LLM_MODEL` in its environment settings.
+`LLM_MODEL` in its environment settings. `render.yaml` has these settings for Render and Groq; only the API key
+is typed in the dashboard.
 
 ## API
 

@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: finbase-support-assistant
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: LLM_MAX_TOKENS
+        value: "1000"
+      - key: LLM_REASONING_EFFORT
+        value: low
+      - key: LLM_TIMEOUT
+        value: "40"
+      - key: LLM_API_KEY
+        sync: false   # typed in the Render dashboard, never stored here
