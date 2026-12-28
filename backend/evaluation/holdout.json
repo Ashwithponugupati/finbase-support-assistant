@@ -1,0 +1,97 @@
+[
+ {
+  "q": "Can I start a mutual fund SIP with 200 rupees?",
+  "type": "holdout",
+  "doc": "sample_1.pdf",
+  "sections": [
+   "Section 4:",
+   "Q004",
+   "Section 6:"
+  ],
+  "must": [
+   "100"
+  ]
+ },
+ {
+  "q": "How long do I have to report a wrong merchant charge?",
+  "type": "holdout",
+  "doc": "sample_2.pdf",
+  "sections": [
+   "Section 3:",
+   "Q005"
+  ],
+  "must": [
+   "3 calendar days|three"
+  ]
+ },
+ {
+  "q": "How many lounge visits does the Luxe card give?",
+  "type": "holdout",
+  "doc": "sample_3.pdf",
+  "sections": [
+   "Section 1.2:",
+   "Q004"
+  ],
+  "must": [
+   "4"
+  ]
+ },
+ {
+  "q": "On which dates is savings interest paid?",
+  "type": "holdout",
+  "doc": "sample_4.pdf",
+  "sections": [
+   "Section 2:",
+   "Q007"
+  ],
+  "must": [
+   "March 31",
+   "September 30"
+  ]
+ },
+ {
+  "q": "What is the penalty if my EMI bounces?",
+  "type": "holdout",
+  "doc": "sample_5.pdf",
+  "sections": [
+   "Section 5.2:",
+   "Section 21:",
+   "Q005"
+  ],
+  "must": [
+   "500"
+  ]
+ },
+ {
+  "q": "Is Video KYC open on Sunday?",
+  "type": "holdout",
+  "doc": "sample_6.pdf",
+  "sections": [
+   "Section 3:",
+   "Q002"
+  ],
+  "must": [
+   "Monday|no"
+  ]
+ },
+ {
+  "q": "Can I get a loan against my farmland?",
+  "type": "holdout",
+  "doc": "sample_1.pdf",
+  "sections": [
+   "Section 22:",
+   "Q007"
+  ],
+  "must": [
+   "no|not"
+  ]
+ },
+ {
+  "q": "Do you offer car loans?",
+  "type": "holdout-unanswerable"
+ },
+ {
+  "q": "What is the FinBase share price?",
+  "type": "holdout-unanswerable"
+ }
+]

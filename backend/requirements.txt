@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymupdf
+fastembed
+faiss-cpu
+numpy
+httpx
+python-dotenv
+pytest
